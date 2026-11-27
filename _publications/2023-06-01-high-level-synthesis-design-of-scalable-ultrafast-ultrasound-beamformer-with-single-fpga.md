@@ -2,6 +2,8 @@
 title: "High-Level Synthesis Design of Scalable Ultrafast Ultrasound Beamformer With Single FPGA"
 collection: publications
 category: manuscripts
+first_author: true
+jif_2025: 5.1
 permalink: /publication/high-level-synthesis-design-of-scalable-ultrafast-ultrasound-beamformer-with-single-fpga/
 date: 2023-06-01
 venue: "IEEE Transactions on Biomedical Circuits and Systems"
