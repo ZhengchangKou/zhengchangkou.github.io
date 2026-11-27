@@ -1,64 +1,32 @@
 ---
 layout: archive
-title: "CV"
+title: "Academic CV"
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Academic appointments
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+**Research Assistant Professor**, University of Southern California
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+Alfred E. Mann Department of Biomedical Engineering · July 2026–present
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+**Postdoctoral Research Associate**, University of Illinois Urbana-Champaign
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+Beckman Institute for Advanced Science and Technology · September 2023–June 2026
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+Supported by the Beckman Institute Postdoctoral Fellowship.
+
+## Education
+
+University of Illinois Urbana-Champaign, Electrical and Computer Engineering
+
+- Ph.D., 2023
+- M.S., 2020
+- B.S., 2017
+
+## Research output
+
+[Selected publications](/publications/) · [Google Scholar](https://scholar.google.com/citations?user=yFZJf4QAAAAJ) · [ORCID](https://orcid.org/0000-0001-5322-0267)
