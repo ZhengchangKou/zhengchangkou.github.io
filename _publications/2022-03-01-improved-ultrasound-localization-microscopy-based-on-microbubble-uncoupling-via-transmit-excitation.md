@@ -2,6 +2,7 @@
 title: "Improved Ultrasound Localization Microscopy Based on Microbubble Uncoupling via Transmit Excitation"
 collection: publications
 category: manuscripts
+jif_2025: 4.0
 permalink: /publication/improved-ultrasound-localization-microscopy-based-on-microbubble-uncoupling-via-transmit-excitation/
 date: 2022-03-01
 venue: "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control"
